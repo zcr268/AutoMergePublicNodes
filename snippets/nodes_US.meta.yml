@@ -7,6 +7,16 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
+- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  name: 美国|@ripaojiedian
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+  port: 443
+  server: 143.203.81.124
+  skip-cert-verify: true
+  sni: us1.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89

@@ -1,1 +1,11 @@
-proxies: []
+proxies:
+- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
+  name: 韩国2|@ripaojiedian
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  port: 443
+  server: kd1.kr.fastline0927.com
+  skip-cert-verify: true
+  sni: kd1.kr.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
