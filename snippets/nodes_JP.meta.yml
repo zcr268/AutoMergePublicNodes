@@ -1,11 +1,8 @@
 proxies:
-- auth: h_JYIv3UPQtWnndOyzshsUNJ
-  name: 日本1|@ripaojiedian
-  password: h_JYIv3UPQtWnndOyzshsUNJ
-  port: 443
-  server: cn2.jp.fastline0927.com
+- name: 🇯🇵238246 | ⚡️Telegram = t.me/S...
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
   skip-cert-verify: true
-  sni: cn2.jp.fastline0927.com
   tls: false
   type: hysteria2
-  udp: true

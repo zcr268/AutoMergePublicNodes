@@ -7,13 +7,13 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
-  name: 美国|@ripaojiedian
-  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  name: 美国2|@ripaojiedian
+  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
   port: 443
-  server: 143.203.81.124
+  server: ra1.us.fastinterbf.com
   skip-cert-verify: true
-  sni: us1.fastline0927.com
+  sni: ra1.us.fastinterbf.com
   tls: false
   type: hysteria2
   udp: true

@@ -1,13 +1,4 @@
 proxies:
-- name: 🇹🇼237762 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 88cf97ba4f9d4f05f51eda4b551424c7
-  password: 528960151dfb61782dc3b2181dbf572340df6fd233c2a143
-  port: 32443
-  server: 69.8.139.88
-  sni: tw.cyh777.top
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇹🇼 台湾2|@ripaojiedian
   password: 0324fbc29561
@@ -34,13 +25,33 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- auth: YlijfGmWucFyK7CWFSvhzNw9
+- auth: kmFFq58o-3S3CApfRMdeNjnA
   name: 台湾4|@ripaojiedian
-  password: YlijfGmWucFyK7CWFSvhzNw9
+  password: kmFFq58o-3S3CApfRMdeNjnA
   port: 443
-  server: sky1.tw.fastline0927.com
+  server: sky2.tw.fastline0927.com
   skip-cert-verify: true
-  sni: sky1.tw.fastline0927.com
+  sni: sky2.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: VY9hhRzFmJB5-lsWGx7BZwop
+  name: 台湾7|@ripaojiedian
+  password: VY9hhRzFmJB5-lsWGx7BZwop
+  port: 443
+  server: se1.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: se1.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: APvw2anQUzbMc2SW8xa4dlyC
+  name: 台湾9|@ripaojiedian
+  password: APvw2anQUzbMc2SW8xa4dlyC
+  port: 443
+  server: xw600.tw.fastinterbf.com
+  skip-cert-verify: true
+  sni: xw600.tw.fastinterbf.com
   tls: false
   type: hysteria2
   udp: true
