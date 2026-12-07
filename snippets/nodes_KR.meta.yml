@@ -1,11 +1,1 @@
-proxies:
-- auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  name: 韩国2|@ripaojiedian
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
-  port: 443
-  server: se1.kr.fastline0927.com
-  skip-cert-verify: true
-  sni: se1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
+proxies: []
