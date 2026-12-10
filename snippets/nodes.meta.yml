@@ -1,5 +1,11 @@
 proxies:
-- name: '@meliproxyy'
+- name: 🇺🇸9@exclavevpn
+  password: 106a7dd1-8701-4016-82fb-eb75226390ff
+  port: 443
+  server: img.chesslore.wiki
+  tls: false
+  type: hysteria2
+- name: '@V2ray_Alpha🫑 5'
   obfs: salamander
   obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
   password: 2c11e026-9a44-47f4-9232-712c7a5288ce
@@ -29,6 +35,18 @@ proxies:
   port: 42848
   server: 91.211.27.231
   sni: 91.211.27.231
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '236'
+  obfs: salamander
+  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: false
+  sni: 'portal-702s5.tokmods.top#@ConfigV2RayNG | 🇺🇸 '
   tls: false
   type: hysteria2
 - name: 🚹97@v2ray_configs_pools
@@ -97,6 +115,29 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
+- name: '@canfingV2rayNG'
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  port: 14443
+  server: nl.angelinavpn.com
+  sni: top8hs.online
+  tls: false
+  type: hysteria2
+- name: 🇸🇬SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.179.83.132
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: 🇰🇷KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.180.202.251
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - name: '@OutlineReleasedKey #2'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
@@ -104,16 +145,7 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '@OutlineReleasedKey #3'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.190
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #4'
+- name: '@OutlineReleasedKey #3'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: pl.alderfield.apruxdomain.xyz
@@ -122,7 +154,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #5'
+  name: '@OutlineReleasedKey #4'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: se-reserv.alderfield.apruxdomain.xyz
@@ -130,19 +162,18 @@ proxies:
   sni: se-reserv.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
-- name: 🕹️31@oneclickvpnkeys
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
-  port: 443
-  server: 146.103.102.187
-  sni: docs.blog-forme.ru
-  tls: false
-  type: hysteria2
-- name: '@VPsave'
+- name: '@OutlineReleasedKey #5'
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
   port: 443
   server: 72.5.43.195
   skip-cert-verify: true
   sni: buch-3.turbo-tunnel.com
+  tls: false
+  type: hysteria2
+- name: 📟100@oneclickvpnkeys
+  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+  port: 443
+  server: buch-3.turbo-tunnel.com
   tls: false
   type: hysteria2
 - name: 🚹100@v2ray_configs_pools
@@ -170,7 +201,7 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #7'
+- name: '@OutlineReleasedKey #6'
   password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
   port: 443
   server: 48.102.130.17
@@ -276,18 +307,21 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 🕹️3@oneclickvpnkeys
-  password: ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7
-  port: 8443
-  server: 150.251.142.35
-  sni: speedtestmark.com
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '@canfingV2rayNG #1'
+  password: a8dffcbf-d83e-4711-8694-3a865c39704f
+  port: 444
+  server: ru-mow-01.theunknows.com
+  sni: ru-mow-01.theunknows.com
   tls: false
   type: hysteria2
 - alpn:
   - h2
   - http/1.1
   - h3
-  name: '@MigMigVPNSHOP'
+  name: '@ICV2RAY'
   obfs: salamander
   obfs-password: 3o2w8n0teyh0syjs
   password: ai8f50xzr51p6qwn
@@ -327,7 +361,7 @@ proxies:
   sni: vpn.local
   tls: false
   type: hysteria2
-- name: '@VPsave #1'
+- name: '@OutlineReleasedKey #7'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
@@ -340,6 +374,14 @@ proxies:
   server: 50.7.38.243
   skip-cert-verify: false
   sni: promo.betust.net
+  tls: false
+  type: hysteria2
+- name: 📟45@oneclickvpnkeys
+  password: dongtaiwang.com
+  port: 22000
+  server: 62.210.124.146
+  skip-cert-verify: true
+  sni: www.microsoft.com
   tls: false
   type: hysteria2
 - name: 🪔62@oneclickvpnkeys
@@ -358,24 +400,13 @@ proxies:
   sni: www.microsoft.com
   tls: false
   type: hysteria2
-- name: 'Channel : @Daily_Configs #1'
-  obfs: salamander
-  obfs-password: yrv38qwan34ik795
-  password: mcfnc10qzs0jt5g5
-  port: 29571
-  server: mahan.drag0n.ir
-  skip-cert-verify: true
-  sni: mahan.drag0n.ir
-  tls: false
-  type: hysteria2
-- name: 'Channel : @Daily_Configs #2'
-  obfs: salamander
-  obfs-password: yrv38qwan34ik795
-  password: mcfnc10qzs0jt5g5
-  port: 52819
-  server: mahan.drag0n.ir
-  skip-cert-verify: true
-  sni: mahan.drag0n.ir
+- alpn:
+  - h3
+  name: '@OutlineReleasedKey #9'
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  sni: app.streamru30.net
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
@@ -533,14 +564,6 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 🇩🇪 德国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
 - name: 台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -548,15 +571,6 @@ proxies:
   server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
-  type: trojan
-  udp: true
-- name: 香港|@ripaojiedian
-  network: tcp
-  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
-  port: 27110
-  server: hkff.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
   type: trojan
   udp: true
 - client-fingerprint: chrome
@@ -567,6 +581,13 @@ proxies:
   skip-cert-verify: true
   sni: images.ctfassets.net
   type: anytls
+  udp: true
+- cipher: aes-256-gcm
+  name: 日本2|@ripaojiedian
+  password: '123456'
+  port: 5555
+  server: 8.216.8.135
+  type: ss
   udp: true
 - name: BE_speednode_0001
   port: 443
