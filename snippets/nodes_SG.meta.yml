@@ -7,3 +7,11 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- name: 新加坡2|@ripaojiedian
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  port: 50000
+  server: 13.214.136.57
+  skip-cert-verify: true
+  sni: sg-transit-2.nebulacloud.win
+  tls: false
+  type: hysteria2
