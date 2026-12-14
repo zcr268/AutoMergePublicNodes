@@ -1,19 +1,10 @@
 proxies:
-- name: 🇸🇬SG-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.151.210.160
+- name: 新加坡|@ripaojiedian
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
   skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- auth: WYkP20f6ry2XbFsvQV1T4PPR
-  name: 新加坡2|@ripaojiedian
-  password: WYkP20f6ry2XbFsvQV1T4PPR
-  port: 50000
-  server: 13.214.136.57
-  skip-cert-verify: true
-  sni: sg-transit-2.nebulacloud.win
-  tls: false
-  type: hysteria2
+  sni: www.biliimg.com
+  type: trojan
   udp: true

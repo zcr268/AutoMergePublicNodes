@@ -7,14 +7,6 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 👁71@oneclickvpnkeys
-  password: gf1
-  port: 443
-  server: 66.94.121.46
-  skip-cert-verify: true
-  sni: 66.94.121.46
-  tls: false
-  type: hysteria2
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
