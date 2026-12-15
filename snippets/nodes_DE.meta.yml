@@ -1,10 +1,11 @@
 proxies:
-- name: 🇩🇪12@exclavevpn
-  password: 0xJ5rAQVkpnQxcwec26DWh
+- name: 📤41@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
+  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
   port: 443
-  server: 188.225.83.219
-  skip-cert-verify: true
-  sni: www.godotengine.org
+  server: hhhhh.apruxdomain.lol
+  sni: hhhhh.apruxdomain.lol
   tls: false
   type: hysteria2
 - name: DE_speednode_0003
