@@ -7,6 +7,13 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
+- name: 🇺🇸245693 | ⚡️Telegram = t.me/S...
+  password: suAmQS9LlInNq4Wumh-FUF4GGlpgmG_g
+  port: 8443
+  server: 159.223.157.129
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
