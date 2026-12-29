@@ -1,13 +1,12 @@
 proxies:
-- client-fingerprint: chrome
-  name: 🇸🇬 新加坡2|@ripaojiedian
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  port: 24200
-  server: hk-1.fzvip1.com
+- name: 🇸🇬SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 13.212.57.108
   skip-cert-verify: true
-  sni: www.lamer.com.sg
-  type: anytls
-  udp: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
