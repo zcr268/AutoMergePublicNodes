@@ -6,6 +6,16 @@ proxies:
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
+- name: 🇩🇪 德国2|@ripaojiedian
+  network: tcp
+  port: 2080
+  server: 2a01:4f8:1c1b:1635::1
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125
