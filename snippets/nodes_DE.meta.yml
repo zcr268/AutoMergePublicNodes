@@ -1,18 +1,4 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 德国|@ripaojiedian
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国2|@ripaojiedian
-  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
-  port: 443
-  server: 34.247.66.20
-  type: ss
-  udp: true
 - name: DE_speednode_0001
   port: 443
   server: 213.109.163.119
